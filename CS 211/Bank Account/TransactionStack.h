@@ -21,6 +21,10 @@ public:
   TransactionStack();
   ~TransactionStack();
 
+  // Prevent unsafe shallow copying of dynamically allocated nodes.
+TransactionStack(const TransactionStack&) = delete;
+TransactionStack& operator=(const TransactionStack&) = delete;
+
   Transaction *top() const;
   void push(const string &, double);
   void pop();

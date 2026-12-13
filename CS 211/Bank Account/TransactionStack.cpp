@@ -12,12 +12,10 @@ void TransactionStack::push(const string&transaction_type, double amount){
   top_ = newTransaction;
 }
 
-TransactionStack:: ~TransactionStack(){
-  while(this->top_ != nullptr){
-    Transaction* temp = this->top_;
-    this-> top_ = this->top_->under;
-    delete temp;
-  }
+// Releases all dynamically allocated transaction nodes.
+TransactionStack::~TransactionStack()
+{
+    clear();
 }
 
 Transaction* TransactionStack::top() const{
@@ -34,8 +32,11 @@ void TransactionStack::pop(){
     delete temp;
 }
 
-void TransactionStack::clear(){
-    while(top_){
+// Removes all transactions while preserving the stack object.
+void TransactionStack::clear()
+{
+    while (top_ != nullptr)
+    {
         pop();
     }
 }
