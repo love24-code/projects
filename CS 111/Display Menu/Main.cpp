@@ -1,7 +1,9 @@
-#include <iostream>
 #include "library.h"
 
-int main() {
-    displayMenu();  // call the function
+// Application entry point.
+int main()
+{
+    displayMenu();
+
     return 0;
 }
