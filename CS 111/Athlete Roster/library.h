@@ -1,15 +1,23 @@
+
 #ifndef LIBRARY_H
 #define LIBRARY_H
 
 #include <string>
 #include <vector>
-using namespace std;
 
-// Function declarations
+// Displays the available menu options.
 void menu();
-void addPlayer(vector<string>& roster);
-void removePlayer(vector<string>& roster);
-void displayRoster(const vector<string>& roster);
+
+// Adds a player to the roster.
+void addPlayer(std::vector<std::string>& roster);
+
+// Removes a player from the roster.
+void removePlayer(std::vector<std::string>& roster);
+
+// Displays all players currently on the roster.
+void displayRoster(const std::vector<std::string>& roster);
+
+// Displays an error message for invalid menu choices.
 void invalidChoice();
 
-#endif
+#endif // LIBRARY_H
