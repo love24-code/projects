@@ -42,3 +42,9 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.log
+
+# Java compiled files
+*.class
+
+# Java build output
+out/
