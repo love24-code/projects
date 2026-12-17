@@ -1,0 +1,74 @@
+[
+  {
+    "learning_rate":0.03,
+    "max_depth":2,
+    "n_estimators":100,
+    "validation_top1_accuracy":0.696969697,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "learning_rate":0.03,
+    "max_depth":2,
+    "n_estimators":200,
+    "validation_top1_accuracy":0.696969697,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "learning_rate":0.03,
+    "max_depth":4,
+    "n_estimators":100,
+    "validation_top1_accuracy":0.696969697,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "learning_rate":0.03,
+    "max_depth":4,
+    "n_estimators":200,
+    "validation_top1_accuracy":0.7575757576,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "learning_rate":0.1,
+    "max_depth":2,
+    "n_estimators":100,
+    "validation_top1_accuracy":0.6666666667,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "learning_rate":0.1,
+    "max_depth":2,
+    "n_estimators":200,
+    "validation_top1_accuracy":0.6363636364,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "learning_rate":0.1,
+    "max_depth":4,
+    "n_estimators":100,
+    "validation_top1_accuracy":0.7575757576,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "learning_rate":0.1,
+    "max_depth":4,
+    "n_estimators":200,
+    "validation_top1_accuracy":0.7575757576,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  }
+]

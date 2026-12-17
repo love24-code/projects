@@ -1,0 +1,268 @@
+[
+  {
+    "feature":"season_win_rate",
+    "importance":0.1681338701,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"current_championship_rank",
+    "importance":0.1658728675,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"season_best_finish",
+    "importance":0.1063187826,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"season_podium_rate",
+    "importance":0.1060901665,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"season_wins",
+    "importance":0.0703583497,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"season_avg_grid",
+    "importance":0.0538260357,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_standing_position",
+    "importance":0.0519524835,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_standing_wins",
+    "importance":0.0436370999,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"season_points",
+    "importance":0.0397978705,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"current_championship_points",
+    "importance":0.0348297613,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"season_podiums",
+    "importance":0.0299537725,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_status_prior_finished_flag",
+    "importance":0.0214424175,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"season_avg_finish",
+    "importance":0.0130297664,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_prior_podium_rate",
+    "importance":0.0116341436,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_prior_avg_finish",
+    "importance":0.0114758001,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"team_standing_position",
+    "importance":0.0109540227,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"team_prior_avg_finish",
+    "importance":0.0082716764,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"team_prior_races",
+    "importance":0.0076015401,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_prior_starts",
+    "importance":0.00712636,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"grid",
+    "importance":0.0066786827,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"races_completed",
+    "importance":0.0050852203,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_age",
+    "importance":0.0046042766,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"season_starts",
+    "importance":0.0036289351,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"team_prior_podium_rate",
+    "importance":0.00261468,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"circuit_altitude",
+    "importance":0.0023365648,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"team_standing_points",
+    "importance":0.0022661998,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"constructor_result_prior_points",
+    "importance":0.001522401,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_status_prior_classified_flag",
+    "importance":0.0014769588,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"circuit_lng",
+    "importance":0.001415454,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_standing_points",
+    "importance":0.0013389284,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_laps_prior_laps_recorded",
+    "importance":0.0013032267,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"circuit_lat",
+    "importance":0.0010856599,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"qualifying_position",
+    "importance":0.001085552,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_laps_prior_lap_std_ms",
+    "importance":0.0004924317,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_laps_prior_lap_mean_ms",
+    "importance":0.0004851595,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"team_standing_wins",
+    "importance":0.0002728822,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_pits_prior_pit_avg_ms",
+    "importance":0.0,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  },
+  {
+    "feature":"driver_pits_prior_pit_count",
+    "importance":0.0,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"random_forest"
+  }
+]

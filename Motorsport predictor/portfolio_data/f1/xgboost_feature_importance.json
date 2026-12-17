@@ -1,0 +1,268 @@
+[
+  {
+    "feature":"season_podium_rate",
+    "importance":0.27342767,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"current_championship_rank",
+    "importance":0.27289993,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"season_win_rate",
+    "importance":0.06028978,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"qualifying_position",
+    "importance":0.050410543,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_status_prior_classified_flag",
+    "importance":0.02887362,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"season_avg_grid",
+    "importance":0.024971316,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"team_prior_races",
+    "importance":0.024026979,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"grid",
+    "importance":0.023073068,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_prior_starts",
+    "importance":0.021133624,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"races_completed",
+    "importance":0.019568065,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"circuit_lng",
+    "importance":0.017086504,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_laps_prior_laps_recorded",
+    "importance":0.015721923,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_status_prior_finished_flag",
+    "importance":0.012514248,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"team_standing_points",
+    "importance":0.012373895,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_prior_avg_finish",
+    "importance":0.011894232,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_age",
+    "importance":0.011726199,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_laps_prior_lap_std_ms",
+    "importance":0.011677784,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"team_standing_position",
+    "importance":0.010872203,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_standing_position",
+    "importance":0.01041171,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"season_avg_finish",
+    "importance":0.010267645,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"season_starts",
+    "importance":0.009246908,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"constructor_result_prior_points",
+    "importance":0.008530546,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_laps_prior_lap_mean_ms",
+    "importance":0.007611788,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"circuit_lat",
+    "importance":0.007290396,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"team_prior_avg_finish",
+    "importance":0.0070901257,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"team_prior_podium_rate",
+    "importance":0.006500076,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_prior_podium_rate",
+    "importance":0.0064033917,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"season_wins",
+    "importance":0.0063300906,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"circuit_altitude",
+    "importance":0.0057991543,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"current_championship_points",
+    "importance":0.0044106413,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_standing_points",
+    "importance":0.0043577487,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"season_points",
+    "importance":0.003208179,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"season_best_finish",
+    "importance":0.0,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"season_podiums",
+    "importance":0.0,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_pits_prior_pit_avg_ms",
+    "importance":0.0,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_pits_prior_pit_count",
+    "importance":0.0,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"driver_standing_wins",
+    "importance":0.0,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  },
+  {
+    "feature":"team_standing_wins",
+    "importance":0.0,
+    "series_id":"f1",
+    "series_name":"Formula 1",
+    "model":"xgboost"
+  }
+]

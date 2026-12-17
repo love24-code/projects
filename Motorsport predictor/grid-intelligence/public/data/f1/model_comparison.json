@@ -1,0 +1,74 @@
+[
+  {
+    "model":"random_forest",
+    "split":"trainval",
+    "top1_accuracy":0.7340425532,
+    "top3_accuracy":0.9893617021,
+    "champion_f1":0.7340425532,
+    "log_loss":0.1341549642,
+    "brier_score":0.0406027784,
+    "season_checkpoints":188,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  },
+  {
+    "model":"random_forest",
+    "split":"test",
+    "top1_accuracy":0.8055555556,
+    "top3_accuracy":1.0,
+    "champion_f1":0.8055555556,
+    "log_loss":0.2068020569,
+    "brier_score":0.0638893352,
+    "season_checkpoints":36,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  },
+  {
+    "model":"xgboost",
+    "split":"trainval",
+    "top1_accuracy":0.835106383,
+    "top3_accuracy":1.0,
+    "champion_f1":0.835106383,
+    "log_loss":0.0762131065,
+    "brier_score":0.0232778266,
+    "season_checkpoints":188,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  },
+  {
+    "model":"xgboost",
+    "split":"test",
+    "top1_accuracy":0.8055555556,
+    "top3_accuracy":1.0,
+    "champion_f1":0.8055555556,
+    "log_loss":0.1475002021,
+    "brier_score":0.0441300832,
+    "season_checkpoints":36,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  },
+  {
+    "model":"championship_leader_baseline",
+    "split":"trainval",
+    "top1_accuracy":0.6755319149,
+    "top3_accuracy":null,
+    "champion_f1":null,
+    "log_loss":null,
+    "brier_score":null,
+    "season_checkpoints":188,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  },
+  {
+    "model":"championship_leader_baseline",
+    "split":"test",
+    "top1_accuracy":0.8055555556,
+    "top3_accuracy":null,
+    "champion_f1":null,
+    "log_loss":null,
+    "brier_score":null,
+    "season_checkpoints":36,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  }
+]

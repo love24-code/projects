@@ -1,0 +1,83 @@
+[
+  {
+    "model":"random_forest",
+    "checkpoint":"25%",
+    "correct":9,
+    "total":12,
+    "accuracy":0.75,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  },
+  {
+    "model":"random_forest",
+    "checkpoint":"50%",
+    "correct":8,
+    "total":12,
+    "accuracy":0.6666666667,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  },
+  {
+    "model":"random_forest",
+    "checkpoint":"75%",
+    "correct":12,
+    "total":12,
+    "accuracy":1.0,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  },
+  {
+    "model":"xgboost",
+    "checkpoint":"25%",
+    "correct":9,
+    "total":12,
+    "accuracy":0.75,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  },
+  {
+    "model":"xgboost",
+    "checkpoint":"50%",
+    "correct":8,
+    "total":12,
+    "accuracy":0.6666666667,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  },
+  {
+    "model":"xgboost",
+    "checkpoint":"75%",
+    "correct":12,
+    "total":12,
+    "accuracy":1.0,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  },
+  {
+    "model":"championship_leader_baseline",
+    "checkpoint":"25%",
+    "correct":9,
+    "total":12,
+    "accuracy":0.75,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  },
+  {
+    "model":"championship_leader_baseline",
+    "checkpoint":"50%",
+    "correct":8,
+    "total":12,
+    "accuracy":0.6666666667,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  },
+  {
+    "model":"championship_leader_baseline",
+    "checkpoint":"75%",
+    "correct":12,
+    "total":12,
+    "accuracy":1.0,
+    "series_id":"f1",
+    "series_name":"Formula 1"
+  }
+]

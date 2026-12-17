@@ -1,0 +1,59 @@
+
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+dist-ssr/
+build/
+
+# Vite cache
+.vite/
+.vite-temp/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+*.local
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor settings
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Duplicate project directory
+/grid-intelligence/
+
+# Temporary backups
+*.bak
+*.tmp
+*_backup.json
+
+# Test coverage
+coverage/

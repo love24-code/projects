@@ -1,0 +1,21 @@
+{
+  "series_id": "f1",
+  "series_name": "Formula 1",
+  "participant_type": "driver",
+  "models": [
+    "random_forest",
+    "xgboost"
+  ],
+  "checkpoints": [
+    25,
+    50,
+    75
+  ],
+  "dataset_start_year": 1950,
+  "dataset_end_year": 2024,
+  "test_start_year": 2013,
+  "test_end_year": 2024,
+  "prediction_type": "championship",
+  "score_type": "raw_model_score",
+  "status": "available"
+}

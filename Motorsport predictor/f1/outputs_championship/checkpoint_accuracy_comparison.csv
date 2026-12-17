@@ -1,0 +1,10 @@
+model,checkpoint,correct,total,accuracy
+random_forest,25%,9,12,0.75
+random_forest,50%,8,12,0.6666666666666666
+random_forest,75%,12,12,1.0
+xgboost,25%,9,12,0.75
+xgboost,50%,8,12,0.6666666666666666
+xgboost,75%,12,12,1.0
+championship_leader_baseline,25%,9,12,0.75
+championship_leader_baseline,50%,8,12,0.6666666666666666
+championship_leader_baseline,75%,12,12,1.0
